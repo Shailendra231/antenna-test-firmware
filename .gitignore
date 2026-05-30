@@ -1,0 +1,9 @@
+# ESP-IDF build output
+build/
+
+# Generated sdkconfig (regenerated from sdkconfig.defaults)
+sdkconfig
+sdkconfig.old
+
+# Components downloaded by the IDF Component Manager
+managed_components/

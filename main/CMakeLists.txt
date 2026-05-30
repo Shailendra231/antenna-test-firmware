@@ -1,0 +1,11 @@
+idf_component_register(
+    SRCS
+        "antenna_main.c"
+        "gatt_handlers.c"
+        "ota_protocol.c"
+    INCLUDE_DIRS
+        "include"
+    REQUIRES
+        bt
+        nvs_flash
+)
